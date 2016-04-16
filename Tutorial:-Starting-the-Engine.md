@@ -1,0 +1,1 @@
+The Dingo Engine has an Engine class that you extend to make a Game class. This is where the game loop and other things will be handled. Every Dingo game has two classes at the very least. One is the main class to initialize the Engine object, and call the `init()` method. It looks like this:
