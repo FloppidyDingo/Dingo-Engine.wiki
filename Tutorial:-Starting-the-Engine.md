@@ -71,6 +71,6 @@ public class Main extends Engine{
     
 }
 
-To start the Dingo Engine's magic, there is one method you need to call before anything else. In your init code should be `this.start();`. Calling that starts the Dingo Engine and initializes all of the main objects.
+To start the Dingo Engine's magic, there is one method you need to call before anything else. In your init code should be `this.start();`. Calling that starts the Dingo Engine and initializes all of the main objects. To start the routine calling of the `frame()` method, you need to call `this.setRunning(true);`.
 
 In the next tutorial, I'll show how to configure the Engine's inner workings through settings!
