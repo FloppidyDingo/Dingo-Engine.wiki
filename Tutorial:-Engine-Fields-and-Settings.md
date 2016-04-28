@@ -1,0 +1,11 @@
+The Engine class comes with three global fields you can use: `stage`, `phy`, and `animTimer`. Out of those three, you're going to be using `stage` and `phy` the most. `animTimer` doesn't have much purpose to be accessed directly, because it's managed by the Engine class. Let's discuss these objects in more detail.
+
+The `stage` object is a standard JavaFX Stage. When you want to change the game Scene, you call reference this object's `setScene()` method. Depending on the game, you may end up calling that method many times. But that's just about the only reason why one would want to reference the `stage` object.
+
+The phy object is the Engine's physics engine. One would reference this for a number of things, from changing the behavior of the physics to retrieving specific game objects, to moving the camera around.
+
+The Engine's behavior can also be configured through settings. The Engine class itself only has one setting, the `setFPS()` method. This method takes in any integer, and that'll be the framerate. However, changing this changes the speed of the game itself. The default value is 60 FPS. You can access this setting by referencing `this`.
+
+The physics engine also has some settings you can change. We'll discuss the basic ones first. To change the gravity, you call the `setGravity()` method, with the input being a double value representing the force of gravity in arbitrary units. Another setting relating to gravity is `setTerminalVelocity()`, where the input is a double value representing the maximum velocity before gravity stops being applied. This is a safety measure that stops falling objects from falling at insanely large speeds. One more basic setting is the `setMode()` method. It takes two valid arguments: `Physics.PLATFORMER`, which makes the game behave like a platformer, and `Physics.TOP_DOWN`, which makes the game behave like a top-down game, like 2D RPGs. There are other settings for the physics engine, but they will be discussed later on. You can reference these settings through the `phy` object.
+
+Next, I'll discuss how to actually get things on the screen with Entities and Maps.
