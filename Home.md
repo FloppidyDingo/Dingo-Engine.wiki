@@ -1,2 +1,3 @@
 Welcome to the Dingo-Engine wiki!
-(Nothing to see... yet)
+
+Here you will find tutorials as to how to use the Engine, and make a sample game. These tutorials aren't finished, and are slowly being added over time.
