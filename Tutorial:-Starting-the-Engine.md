@@ -10,7 +10,7 @@ public class Test extends Application{
     
     @Override
     public void start(Stage primaryStage) {
-        new Main().init();
+        new Main().start();
     }
 
     public static void main(String[] args) {
