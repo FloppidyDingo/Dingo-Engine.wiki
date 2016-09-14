@@ -55,18 +55,18 @@ public class Main extends Engine{
     public void init() { //called when the game starts up
         
     }
-    
+
+    @Override
+    public void KeyPressed(String key) {//called when a key press is detected by the key mapper
+        
+    }
+
+    @Override
+    public void KeyReleased(String key) {//called when a key release is detected by the key mapper
+        
+    }
 }
 
-@Override
-public void KeyPressed(String key) {//called when a key press is detected by the key mapper
-    
-}
-
-@Override
-public void KeyReleased(String key) {//called when a key release is detected by the key mapper
-    
-}
 ```
 
 To start the routine calling of the `frame()` method (and pretty much the entire engine), you need to call `this.setRunning(true);`.
