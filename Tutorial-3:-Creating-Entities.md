@@ -22,7 +22,9 @@ skin.bufferSkinDef("data/skins/human1_def.png"); //register a frame definition i
 skin.setFrame(0); //Set the frame to 0. The base image is not updated to its proper frames until you tell it what frame to display.
 ```
 
-Now we have out skin! But a skin is useless without an entity to attach to, so let's make one:
+# Entities
+
+Now we have our skin! But a skin is useless without an entity to attach to, so let's make one:
 
 ```JAVA
 Entity e1 = new Entity(skin);
